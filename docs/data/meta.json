@@ -1,22 +1,22 @@
 {
- "generated_at": "2026-12-07T13:49:50+00:00",
+ "generated_at": "2026-12-14T19:31:51+00:00",
  "demo_data": false,
  "institution": "University of Cape Town",
  "short_name": "UCT",
  "lens": "Health Professions Education",
  "from_year": 2006,
  "counts": {
-  "date": "2026-12-07",
-  "in_scope": 36818,
-  "fhs": 36743,
-  "hpe": 571,
+  "date": "2026-12-14",
+  "in_scope": 36754,
+  "fhs": 36679,
+  "hpe": 568,
   "review_candidates": 41,
-  "scopus": 907,
+  "scopus": 906,
   "wos": 0,
-  "harvested": 74150,
-  "dropped_no_institution_mention": 1522,
+  "harvested": 74245,
+  "dropped_no_institution_mention": 1742,
   "retracted_excluded": 0,
-  "unresolved_external_dois": 48
+  "unresolved_external_dois": 49
  },
  "fhs_rule": "any",
  "core_journals": [
@@ -156,6 +156,15 @@
    "hpe": "571",
    "review_candidates": "41",
    "scopus": "907",
+   "wos": "0"
+  },
+  {
+   "date": "2026-12-14",
+   "in_scope": "36754",
+   "fhs": "36679",
+   "hpe": "568",
+   "review_candidates": "41",
+   "scopus": "906",
    "wos": "0"
   }
  ]
